@@ -589,6 +589,37 @@ https://www.tooplate.com/view/2119-gymso-fitness
     color: var(--primary-color);
   }
 
+  .site-footer h4 {
+    color: var(--heading-color);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+  }
+
+  .footer-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-menu li {
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-menu li a {
+    color: var(--p-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .footer-menu li a:hover {
+    color: var(--primary-color);
+  }
+
+  .site-footer .social-icon {
+    margin-top: 1rem;
+  }
+
 
   /*---------------------------------------
      SOCIAL ICON              
